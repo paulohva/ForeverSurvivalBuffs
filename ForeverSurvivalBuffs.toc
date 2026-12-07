@@ -11,9 +11,6 @@
 ## OptionalDeps: ZulsToolkit
 ## SavedVariables: ForeverSurvivalBuffsDB
 ## IconTexture: Interface\AddOns\ForeverSurvivalBuffs\Media\Icon
-## AddonCompartmentFunc: ForeverSurvivalBuffs_OnAddonCompartmentClick
-## AddonCompartmentFuncOnEnter: ForeverSurvivalBuffs_OnAddonCompartmentEnter
-## AddonCompartmentFuncOnLeave: ForeverSurvivalBuffs_OnAddonCompartmentLeave
 
 Core.lua
 Locales.lua

@@ -134,3 +134,15 @@ end
 function ForeverSurvivalBuffs_OnAddonCompartmentLeave()
 	GameTooltip:Hide()
 end
+
+-- Registered here rather than in the .toc so the menu keeps the plain icon: the .toc's
+-- IconTexture (the AddOns list) carries Zul's Toolkit's mark.
+if AddonCompartmentFrame and AddonCompartmentFrame.RegisterAddon then
+	AddonCompartmentFrame:RegisterAddon({
+		text = "ForeverSurvivalBuffs",
+		icon = ns.COMPARTMENT_ICON,
+		func = function(_, input) ForeverSurvivalBuffs_OnAddonCompartmentClick(nil, input and input.buttonName) end,
+		funcOnEnter = function(button) ForeverSurvivalBuffs_OnAddonCompartmentEnter(nil, button) end,
+		funcOnLeave = function() ForeverSurvivalBuffs_OnAddonCompartmentLeave() end,
+	})
+end
