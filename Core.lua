@@ -12,6 +12,8 @@ ns.ICON = "Interface\\AddOns\\ForeverSurvivalBuffs\\Media\\Icon"
 ns.PORTRAIT = "Interface\\AddOns\\ForeverSurvivalBuffs\\Media\\Portrait"
 -- the minimap button's ring hides the icon's edges: the cheese a little smaller, centred
 ns.MINIMAP_ICON = "Interface\\AddOns\\ForeverSurvivalBuffs\\Media\\Minimap"
+-- the game's AddOns menu by the minimap: the plain logo (Icon carries Zul's Toolkit's mark)
+ns.COMPARTMENT_ICON = "Interface\\AddOns\\ForeverSurvivalBuffs\\Media\\Compartment"
 
 local DB_VERSION = 2
 
