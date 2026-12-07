@@ -105,7 +105,17 @@ local function Build()
 		return
 	end
 	local layout
-	category, layout = Settings.RegisterVerticalLayoutCategory(ns.NAME)
+	-- under Zul's Toolkit's options when it's installed (it loads first: OptionalDeps in the
+	-- .toc), on its own page otherwise; the addon never needs the toolkit
+	local parent, nested = ZulsToolkit_SettingsCategory, false
+	if parent and Settings.RegisterVerticalLayoutSubcategory then
+		local ok, sub, subLayout = pcall(Settings.RegisterVerticalLayoutSubcategory, parent, ns.NAME)
+		if ok and sub then
+			category, layout = sub, subLayout
+			nested = true
+		end
+	end
+	if not nested then category, layout = Settings.RegisterVerticalLayoutCategory(ns.NAME) end
 	local s = ns.db.settings
 
 	-- each piece on its own, so one API difference doesn't take the whole panel down
@@ -144,7 +154,7 @@ local function Build()
 		L["Left-click opens the buffs window, right-click the options."], true,
 		function() return not s.minimapHidden end, function(value) ns.MinimapButton.SetShown(value, true) end)
 
-	Settings.RegisterAddOnCategory(category)
+	if not nested then Settings.RegisterAddOnCategory(category) end
 end
 
 ns.Listen("DB_READY", Build)

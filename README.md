@@ -1,5 +1,7 @@
 # ForeverSurvivalBuffs
 
+*Part of [Zul's Toolkit](https://www.curseforge.com/wow/addons/zuls-toolkit), a set of small quality-of-life addons.*
+
 A small reminder for **WoW: Forever**: an icon shows up for each buff you're missing, and nothing
 shows when you have them all.
 
@@ -32,7 +34,8 @@ ticked at first.
 - **Minimap button:** left-click opens the buffs window (tick what you want to be reminded of),
   right-click the options. Both also work from the game's AddOns menu.
 - **Move the reminders:** Alt + drag, or untick *Lock position* in the options to place them.
-- **Options:** Options > AddOns > ForeverSurvivalBuffs (or the gear in the buffs window): show or hide
+- **Options:** Options > AddOns > ForeverSurvivalBuffs, or Zul's Toolkit > ForeverSurvivalBuffs with
+  [Zul's Toolkit](https://www.curseforge.com/wow/addons/zuls-toolkit) installed (or the gear in the buffs window): show or hide
   the reminders, hide them in combat, icon size, how long before the end to warn, position, minimap
   button.
 
