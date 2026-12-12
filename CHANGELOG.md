@@ -4,6 +4,11 @@ All notable changes to ForeverSurvivalBuffs are listed here.
 
 ## Unreleased
 
+## 1.4.4
+
+- In the game's AddOns list, with Zul's Toolkit installed, it's listed inside Zul's Toolkit (as Spoken's
+  modules are). It still works on its own: without the toolkit it's listed by itself.
+
 ## 1.4.3
 
 - Zul's Toolkit's mark on the icon is bigger, the same as on CurseForge.
